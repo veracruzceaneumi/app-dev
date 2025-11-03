@@ -1,6 +1,8 @@
 # app-dev
 ## My first repository
 
+### My favorite movie is "Everything, Everywhere, All at Once".
+
 **Release Date:**
 March 11, 2022 (US)
 
